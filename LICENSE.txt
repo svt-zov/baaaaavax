@@ -1,0 +1,34 @@
+Custom License for Explosion Overhaul Mod  
+Copyright © 2025 Vinlanx. All rights reserved.
+
+You are permitted to:
+
+- Use this mod in non-commercial modpacks or videos, provided that proper credit is given.
+- Share the unmodified version of the mod.
+- Modify the mod for personal and private use only.
+
+You are NOT permitted to:
+
+- Use this mod or any part of it for commercial purposes.
+- Re-upload or redistribute modified or unmodified versions of this mod without explicit written permission.
+- Include this mod in paid modpacks, monetized servers, or any commercial platform.
+
+Liability Disclaimer:
+The author of this mod is not responsible for any unauthorized redistribution, modification, or commercial use performed by third parties. Any legal issues arising from such actions fall solely on the individuals involved in the unauthorized use.
+
+Attribution Notice:  
+This mod includes third-party assets used under their respective licenses:
+
+- Explosion animation textures based on assets by "huykhoi2407" from CGTrader  
+  https://www.cgtrader.com/designers/huykhoi2407
+
+- Explosion animation textures based on video Green Screen Ai 
+  https://www.youtube.com/shorts/kiL6WBmBCPk
+
+- Sound effects from Pixabay under the Pixabay License:
+  - https://pixabay.com/sound-effects/033830-fxlm-neon-lights-flicker-bathroomwav-75200/
+  - https://pixabay.com/sound-effects/lights-flicker-on-and-some-electrical-noises-33079/  
+  Provided by "freesound_community"
+
+All third-party assets remain the property of their respective creators and are used in compliance with their stated terms.
+If you are the copyright holder of any referenced asset and object to this usage, please contact the author.

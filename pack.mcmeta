@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Explosion Overhaul: A new level of destruction"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "explosionoverhaul",
+        "path": "intro_gui/.*\\.png"
+      }
+    ]
+  }
+}

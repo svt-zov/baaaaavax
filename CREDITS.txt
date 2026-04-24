@@ -1,0 +1,12 @@
+# Explosion Overhaul Credits
+
+## Assets:
+- Explosion animation textures are based on assets by "huykhoi2407" from CGTrader.
+  Link: https://www.cgtrader.com/designers/huykhoi2407
+
+## Audio:
+- Some sound effects were taken from Pixabay under the Pixabay License, provided by "freesound_community":
+  - https://pixabay.com/sound-effects/033830-fxlm-neon-lights-flicker-bathroomwav-75200/
+  - https://pixabay.com/sound-effects/lights-flicker-on-and-some-electrical-noises-33079/
+  - https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=205398
+  - https://pixabay.com/music/ambient-horror-background-atmosphere-07-389389/

@@ -1,0 +1,61 @@
+plugins {
+    id 'net.neoforged.moddev'
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+}
+
+group = 'com.vinlanx'
+version = '0.2.3.0-neoforge'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+base {
+    archivesName = 'explosionoverhaul'
+}
+
+neoForge {
+    version = '21.1.140'
+
+    mods {
+        explosionoverhaul {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+configurations {
+    shade
+    implementation.extendsFrom shade
+}
+
+shadowJar {
+    archiveClassifier.set('')
+    configurations = [project.configurations.shade]
+    mergeServiceFiles()
+}
+
+build.dependsOn shadowJar
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['.']
+            include 'com/vinlanx/explosionoverhaul/**'
+        }
+        resources {
+            srcDirs = ['.']
+            exclude 'com/**'
+            exclude '**/*.java'
+            exclude 'build/**'
+            exclude 'bin/**'
+            exclude '.gradle/**'
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

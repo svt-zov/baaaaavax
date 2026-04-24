@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="explosionoverhaul"
+version="0.2.3.0-neoforge"
+displayName="Explosion Overhaul"
+logoFile="logo.png"
+authors="Vinlanx"
+description='''
+Explosion visuals and sound effects (NeoForge 1.21.1).
+'''
+
+[[dependencies.explosionoverhaul]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.140,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.explosionoverhaul]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
